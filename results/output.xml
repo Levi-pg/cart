@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-02T08:52:53.751230" rpa="false" schemaversion="5">
+<suite id="s1" name="Cart" source="C:\Users\KisJanos\Documents\cart">
+<suite id="s1-s1" name="Sort Alphabetically" source="C:\Users\KisJanos\Documents\cart\sort_alphabetically.robot">
+<test id="s1-s1-t1" name="Sort products Z to A" line="7">
+<kw name="Login To Sauce Demo" owner="loginKeywords">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-03-02T08:52:54.051330" level="INFO">Opening browser 'firefox' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>firefox</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-02T08:52:54.050969" elapsed="5.987523"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.039314" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.038812" elapsed="0.131391"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.170965" level="INFO">Typing text 'secret_sauce' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.170588" elapsed="0.050453"/>
+</kw>
+<kw name="Click Button" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.221556" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.221261" elapsed="0.124678"/>
+</kw>
+<status status="PASS" start="2026-03-02T08:52:54.049982" elapsed="6.296157"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.346867" level="INFO">Clicking element 'class=product_sort_container'.</msg>
+<arg>class=product_sort_container</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.346484" elapsed="0.113755"/>
+</kw>
+<kw name="Sort products Price low to high">
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.461945" level="INFO">Clicking element '//*[@id="header_container"]/div[2]/div/span/select/option[3]'.</msg>
+<arg>//*[@id="header_container"]/div[2]/div/span/select/option[3]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.461252" elapsed="0.106956"/>
+</kw>
+<status status="PASS" start="2026-03-02T08:53:00.460702" elapsed="0.107744"/>
+</kw>
+<kw name="Get All products">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-03-02T08:53:00.569947" level="INFO">${products} = []</msg>
+<var>${products}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.569389" elapsed="0.000821"/>
+</kw>
+<kw name="Get WebElements" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.574088" level="INFO">@{produtElement} = [ &lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="ed919476-4400-4769-9ba4-8d68fb2e2010")&gt; | &lt;selenium.webdriver.remote.webelement.WebElement ...</msg>
+<var>@{produtElement}</var>
+<arg>class=inventory_item_price</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.570436" elapsed="0.003973"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.583541" level="INFO">${productName} = $7.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.575270" elapsed="0.008477"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.583962" elapsed="0.000375"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="ed919476-4400-4769-9ba4-8d68fb2e2010")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.574973" elapsed="0.009463"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.593137" level="INFO">${productName} = $9.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.584772" elapsed="0.008681"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.593676" elapsed="0.000608"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="252992e6-e91a-4561-b325-78d2910215d1")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.584596" elapsed="0.009841"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.605106" level="INFO">${productName} = $15.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.594908" elapsed="0.010382"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.605560" elapsed="0.000358"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="df02e54f-dba0-4a95-852a-1aa7359b6aea")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.594633" elapsed="0.011389"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.614536" level="INFO">${productName} = $15.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.606334" elapsed="0.008369"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.614900" elapsed="0.000335"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="7b2d2809-cf97-4abc-a851-8aacc7b613c1")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.606166" elapsed="0.009165"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.621876" level="INFO">${productName} = $29.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.615638" elapsed="0.006403"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.622242" elapsed="0.000335"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="556de88c-13e9-4ebb-8fa0-50b0f0721e33")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.615471" elapsed="0.007203"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-03-02T08:53:00.630331" level="INFO">${productName} = $49.99</msg>
+<var>${productName}</var>
+<arg>${element}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.622976" elapsed="0.007788"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${products}</arg>
+<arg>${productName}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.630999" elapsed="0.000378"/>
+</kw>
+<var name="${element}">&lt;selenium.webdriver.remote.webelement.WebElement (session="22a74e40-8c94-4596-8568-3717dfb3a987", element="600e8dfb-e4ed-455c-a8ab-b0e18639049b")&gt;</var>
+<status status="PASS" start="2026-03-02T08:53:00.622812" elapsed="0.008666"/>
+</iter>
+<var>${element}</var>
+<value>@{produtElement}</value>
+<status status="PASS" start="2026-03-02T08:53:00.574598" elapsed="0.056957"/>
+</for>
+<return>
+<value>${products}</value>
+<status status="PASS" start="2026-03-02T08:53:00.631659" elapsed="0.000144"/>
+</return>
+<msg time="2026-03-02T08:53:00.631985" level="INFO">${productNames} = ['$7.99', '$9.99', '$15.99', '$15.99', '$29.99', '$49.99']</msg>
+<var>${productNames}</var>
+<status status="PASS" start="2026-03-02T08:53:00.568919" elapsed="0.063266"/>
+</kw>
+<kw name="Verify Price high to low sorting">
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2026-03-02T08:53:00.633633" level="INFO">Length is 6.</msg>
+<msg time="2026-03-02T08:53:00.633955" level="INFO">${lenght} = 6</msg>
+<var>${lenght}</var>
+<arg>${productPrices}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.633065" elapsed="0.001105"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Get From List" owner="Collections">
+<msg time="2026-03-02T08:53:00.635176" level="INFO">${current} = $7.99</msg>
+<var>${current}</var>
+<arg>${productPrices}</arg>
+<arg>${index}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.634861" elapsed="0.000511"/>
+</kw>
+<kw name="Get From List" owner="Collections">
+<msg time="2026-03-02T08:53:00.636225" level="INFO">${next} = $9.99</msg>
+<var>${next}</var>
+<arg>${productPrices}</arg>
+<arg>${index+1}</arg>
+<doc>Returns the value specified with an ``index`` from ``list``.</doc>
+<status status="PASS" start="2026-03-02T08:53:00.635553" elapsed="0.000898"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<msg time="2026-03-02T08:53:00.637385" level="FAIL">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</msg>
+<arg>'${current}' &gt;= '${next}' products not in high to low order</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="FAIL" start="2026-03-02T08:53:00.636638" elapsed="0.005445">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</kw>
+<var name="${index}">0</var>
+<status status="FAIL" start="2026-03-02T08:53:00.634671" elapsed="0.007609">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</iter>
+<var>${index}</var>
+<value>0</value>
+<value>${lenght}-1</value>
+<status status="FAIL" start="2026-03-02T08:53:00.634315" elapsed="0.008077">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</for>
+<arg>${productNames}</arg>
+<status status="FAIL" start="2026-03-02T08:53:00.632543" elapsed="0.010012">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-03-02T08:53:00.642890" elapsed="0.000165"/>
+</kw>
+<kw name="Close Browser" owner="Selenium2Library">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-02T08:53:00.643299" elapsed="0.000146"/>
+</kw>
+<status status="FAIL" start="2026-03-02T08:52:54.046780" elapsed="6.596946">Evaluating expression "'$7.99' &gt;= '$9.99' products not in high to low order" failed: SyntaxError: invalid syntax (&lt;string&gt;, line 1)</status>
+</test>
+<status status="FAIL" start="2026-03-02T08:52:53.796861" elapsed="6.858534"/>
+</suite>
+<status status="FAIL" start="2026-03-02T08:52:53.755927" elapsed="6.902376"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Cart" id="s1" pass="0" fail="1" skip="0">Cart</stat>
+<stat name="Sort Alphabetically" id="s1-s1" pass="0" fail="1" skip="0">Cart.Sort Alphabetically</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
