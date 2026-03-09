@@ -1,177 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-09T08:44:08.364543" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-09T09:12:42.130144" rpa="false" schemaversion="5">
 <suite id="s1" name="Cart" source="C:\Users\KisJanos\Documents\cart">
 <suite id="s1-s1" name="checkVal" source="C:\Users\KisJanos\Documents\cart\checkVal.robot">
-<test id="s1-s1-t1" name="Érvénytelen adatok kezelése - csak számok a névben" line="87">
+<test id="s1-s1-t1" name="Checkout megszakítása - Cancel gombbal" line="146">
 <kw name="Login To Sauce Demo">
 <kw name="Open Browser" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:08.646269" level="INFO">Opening browser 'firefox' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2026-03-09T09:12:42.428604" level="INFO">Opening browser 'firefox' to base url 'https://www.saucedemo.com/'.</msg>
 <arg>https://www.saucedemo.com/</arg>
 <arg>firefox</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-03-09T08:44:08.645881" elapsed="6.088920"/>
+<status status="PASS" start="2026-03-09T09:12:42.428280" elapsed="5.920545"/>
 </kw>
 <kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:14.735753" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-03-09T09:12:48.349632" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
 <arg>id=user-name</arg>
 <arg>standard_user</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:14.735147" elapsed="0.123494"/>
+<status status="PASS" start="2026-03-09T09:12:48.349096" elapsed="0.143635"/>
 </kw>
 <kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:14.859312" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<msg time="2026-03-09T09:12:48.493393" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
 <arg>id=password</arg>
 <arg>secret_sauce</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:14.858917" elapsed="0.074804"/>
+<status status="PASS" start="2026-03-09T09:12:48.493037" elapsed="0.058937"/>
 </kw>
 <kw name="Click Button" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:14.934600" level="INFO">Clicking button 'id=login-button'.</msg>
+<msg time="2026-03-09T09:12:48.552998" level="INFO">Clicking button 'id=login-button'.</msg>
 <arg>id=login-button</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:14.934177" elapsed="0.144381"/>
+<status status="PASS" start="2026-03-09T09:12:48.552340" elapsed="0.114065"/>
 </kw>
-<status status="PASS" start="2026-03-09T08:44:08.644765" elapsed="6.433997"/>
+<status status="PASS" start="2026-03-09T09:12:42.427406" elapsed="6.239320"/>
 </kw>
 <kw name="Click Element" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.079447" level="INFO">Clicking element 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<msg time="2026-03-09T09:12:48.668682" level="INFO">Clicking element 'id=add-to-cart-sauce-labs-backpack'.</msg>
 <arg>id=add-to-cart-sauce-labs-backpack</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.079086" elapsed="0.062130"/>
+<status status="PASS" start="2026-03-09T09:12:48.668045" elapsed="0.094764"/>
 </kw>
 <kw name="Click Element" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.141930" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
+<msg time="2026-03-09T09:12:48.763685" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
 <arg>class=shopping_cart_link</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.141573" elapsed="0.071146"/>
+<status status="PASS" start="2026-03-09T09:12:48.763277" elapsed="0.070402"/>
 </kw>
 <kw name="Click Button" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.216354" level="INFO">Clicking button 'id=checkout'.</msg>
+<msg time="2026-03-09T09:12:48.835694" level="INFO">Clicking button 'id=checkout'.</msg>
 <arg>id=checkout</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.214425" elapsed="0.138335"/>
-</kw>
-<kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.356123" level="INFO">Typing text '12345' into text field 'id=first-name'.</msg>
-<arg>id=first-name</arg>
-<arg>12345</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.354472" elapsed="0.079725"/>
-</kw>
-<kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.435508" level="INFO">Typing text '67890' into text field 'id=last-name'.</msg>
-<arg>id=last-name</arg>
-<arg>67890</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.435075" elapsed="0.024469"/>
-</kw>
-<kw name="Get Value" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.469356" level="INFO">${firstName} = 12345</msg>
-<var>${firstName}</var>
-<arg>id=first-name</arg>
-<doc>Returns the value attribute of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.459902" elapsed="0.009832"/>
-</kw>
-<kw name="Get Value" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:15.477465" level="INFO">${lastName} = 67890</msg>
-<var>${lastName}</var>
-<arg>id=last-name</arg>
-<doc>Returns the value attribute of the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.470578" elapsed="0.007097"/>
+<status status="PASS" start="2026-03-09T09:12:48.834743" elapsed="0.100248"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-03-09T08:44:17.479143" level="INFO">Slept 2 seconds.</msg>
+<msg time="2026-03-09T09:12:50.936858" level="INFO">Slept 2 seconds.</msg>
 <arg>2s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-03-09T08:44:15.478221" elapsed="2.002020"/>
+<status status="PASS" start="2026-03-09T09:12:48.935670" elapsed="2.001692"/>
 </kw>
-<kw name="Replace String Using Regexp" owner="String">
-<msg time="2026-03-09T08:44:17.483460" level="INFO">${firstNameCleaned} = </msg>
-<var>${firstNameCleaned}</var>
-<arg>${firstName}</arg>
-<arg>[0-9]</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces ``pattern`` in the given ``string`` with ``replace_with``.</doc>
-<status status="PASS" start="2026-03-09T08:44:17.482519" elapsed="0.001138"/>
+<kw name="Click Button" owner="Selenium2Library">
+<msg time="2026-03-09T09:12:50.939024" level="INFO">Clicking button 'id=cancel'.</msg>
+<arg>id=cancel</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-09T09:12:50.938249" elapsed="0.085028"/>
 </kw>
-<if>
-<branch type="IF" condition="'${firstNameCleaned}' == ''">
-<kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:17.484889" level="INFO">Typing text 'a' into text field 'id=first-name'.</msg>
-<arg>id=first-name</arg>
-<arg>a</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:17.484505" elapsed="0.023724"/>
+<kw name="Location Should Be" owner="Selenium2Library">
+<msg time="2026-03-09T09:12:51.026073" level="INFO">Current location is 'https://www.saucedemo.com/cart.html'.</msg>
+<arg>https://www.saucedemo.com/cart.html</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2026-03-09T09:12:51.023723" elapsed="0.002550"/>
 </kw>
-<status status="PASS" start="2026-03-09T08:44:17.484105" elapsed="0.024268"/>
-</branch>
-<branch type="ELSE">
-<kw name="Input Text" owner="Selenium2Library">
-<arg>id=first-name</arg>
-<arg>${firstNameCleaned}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-03-09T08:44:17.508665" elapsed="0.000113"/>
-</kw>
-<status status="NOT RUN" start="2026-03-09T08:44:17.508453" elapsed="0.000409"/>
-</branch>
-<status status="PASS" start="2026-03-09T08:44:17.484062" elapsed="0.024854"/>
-</if>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-03-09T08:44:19.509795" level="INFO">Slept 2 seconds.</msg>
+<msg time="2026-03-09T09:12:53.027328" level="INFO">Slept 2 seconds.</msg>
 <arg>2s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-03-09T08:44:17.509135" elapsed="2.000954"/>
+<status status="PASS" start="2026-03-09T09:12:51.026635" elapsed="2.000948"/>
 </kw>
-<kw name="Replace String Using Regexp" owner="String">
-<msg time="2026-03-09T08:44:19.511468" level="INFO">${lastNameCleaned} = </msg>
-<var>${lastNameCleaned}</var>
-<arg>${lastName}</arg>
-<arg>[0-9]</arg>
-<arg>${EMPTY}</arg>
-<doc>Replaces ``pattern`` in the given ``string`` with ``replace_with``.</doc>
-<status status="PASS" start="2026-03-09T08:44:19.510559" elapsed="0.001089"/>
+<kw name="Close Browser" owner="Selenium2Library">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-09T09:12:53.027964" elapsed="3.021835"/>
 </kw>
-<if>
-<branch type="IF" condition="'${lastNameCleaned}' == ''">
-<kw name="Input Text" owner="Selenium2Library">
-<msg time="2026-03-09T08:44:19.512864" level="INFO">Typing text 'a' into text field 'id=last-name'.</msg>
-<arg>id=last-name</arg>
-<arg>a</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-03-09T08:44:19.512540" elapsed="0.033722"/>
-</kw>
-<status status="PASS" start="2026-03-09T08:44:19.512173" elapsed="0.034364"/>
-</branch>
-<branch type="ELSE">
-<kw name="Input Text" owner="Selenium2Library">
-<arg>id=last-name</arg>
-<arg>${lastNameCleaned}</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-03-09T08:44:19.546888" elapsed="0.000149"/>
-</kw>
-<status status="NOT RUN" start="2026-03-09T08:44:19.546626" elapsed="0.000524"/>
-</branch>
-<status status="PASS" start="2026-03-09T08:44:19.512133" elapsed="0.035082"/>
-</if>
-<kw name="Should Be Empty" owner="BuiltIn">
-<msg time="2026-03-09T08:44:19.548681" level="INFO">Length is 0.</msg>
-<arg>${firstNameCleaned}</arg>
-<arg>First name should not contain only numbers</arg>
-<doc>Verifies that the given item is empty.</doc>
-<status status="PASS" start="2026-03-09T08:44:19.547462" elapsed="0.001570"/>
-</kw>
-<kw name="Should Be Empty" owner="BuiltIn">
-<msg time="2026-03-09T08:44:19.550364" level="INFO">Length is 0.</msg>
-<arg>${lastNameCleaned}</arg>
-<arg>Last name should not contain only numbers</arg>
-<doc>Verifies that the given item is empty.</doc>
-<status status="PASS" start="2026-03-09T08:44:19.549627" elapsed="0.001286"/>
-</kw>
-<status status="PASS" start="2026-03-09T08:44:08.641059" elapsed="10.910345"/>
+<status status="PASS" start="2026-03-09T09:12:42.423873" elapsed="13.626765"/>
 </test>
-<status status="PASS" start="2026-03-09T08:44:08.409373" elapsed="11.147207"/>
+<status status="PASS" start="2026-03-09T09:12:42.176277" elapsed="13.880451"/>
 </suite>
-<status status="PASS" start="2026-03-09T08:44:08.369424" elapsed="11.191802"/>
+<status status="PASS" start="2026-03-09T09:12:42.136005" elapsed="13.925221"/>
 </suite>
 <statistics>
 <total>
