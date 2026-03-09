@@ -10,7 +10,7 @@ Login To Sauce Demo
     Click Button   id=login-button
 
 *** Test Cases ***
-Üres mezők ellenőrzése - név item add to cart set name value name lenght not 0
+Üres mezők ellenőrzése - név 
     Login To Sauce Demo
     Click Element  id=add-to-cart-sauce-labs-backpack
     Click Element  class=shopping_cart_link
@@ -20,6 +20,7 @@ Login To Sauce Demo
     ${firstName}=    Get Value    id=first-name
     ${lastName}=    Get Value    id=last-name
     Should Not Be Empty    ${firstName}    First name should not be empty
+    Should Not Be Empty    ${lastName}     Last name should not be empty
 
     
     
@@ -33,6 +34,7 @@ Login To Sauce Demo
     Input Text    id=postal-code   12345
     ${postalCode}=    Get Value    id=postal-code
     Should Not Be Empty    ${postalCode}    Postal code should not be empty
+
 *** Test Cases ***
 Üres mezők ellenőrzése - minden mező üres
     Login To Sauce Demo
@@ -53,17 +55,19 @@ Login To Sauce Demo
     Click Element  id=add-to-cart-sauce-labs-backpack
     Click Element  class=shopping_cart_link
     Click Button   id=checkout
-    ${long_name}=    Evaluate    "A" * 50
+    ${long_name}=    Evaluate    "A" * 100
     Input Text    id=first-name    ${long_name}
     Input Text    id=last-name     ${long_name}
     ${firstName}=    Get Value    id=first-name
     ${lastName}=     Get Value    id=last-name
     ${firstNameLength}=    Evaluate    len('${firstName}')
     ${lastNameLength}=     Evaluate    len('${lastName}')
-    Should Be True    ${firstNameLength} <= 50    First name should be less than or equal to 50 characters
-    Should Be True   ${lastNameLength} <= 50    Last name should be less than or equal to 50 characters
+    Should Be True    ${firstNameLength} <= 100    First name should be less than or equal to 100 characters
+    Should Be True   ${lastNameLength} <= 100    Last name should be less than or equal to 100 characters
+
+
 *** Test Cases ***
-Érvénytelen adatok kezelése - speciális karakterek if contains remove
+Érvénytelen adatok kezelése - speciális karakterek
     Login To Sauce Demo
     Click Element  id=add-to-cart-sauce-labs-backpack
     Click Element  class=shopping_cart_link
@@ -110,6 +114,8 @@ Login To Sauce Demo
     END
     Should Be Empty    ${firstNameCleaned}    First name should not contain only numbers
     Should Be Empty    ${lastNameCleaned}    Last name should not contain only numbers
+
+
 *** Test Cases ***
 Checkout megszakítása - Cancel gombbal
     Login To Sauce Demo
@@ -119,6 +125,8 @@ Checkout megszakítása - Cancel gombbal
     Sleep    2s
     Click Button   id=cancel
     Location Should Be    https://www.saucedemo.com/cart.html
+
+
 *** Test Cases ***
 Érvényes adatokkal sikeres checkout folytatás
     Login To Sauce Demo
